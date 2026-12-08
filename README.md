@@ -14,7 +14,3 @@ ${\color{#928950} my \space}$
 
 
 ${\space}$
-
-
-
-https://files.catbox.moe/79ug0l.png
