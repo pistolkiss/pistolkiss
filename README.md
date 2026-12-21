@@ -45,7 +45,7 @@ ${\space}$
     <td width="400">
       <div align="center">
         <details>
-          <summary>${\color{#653739} links \space}$</summary>
+          <summary>${\color{#928950} clickdat \space}$</summary>
 
 ${\space}$
           [𝖆𝖙𝖆](https://kiribaku.atabook.org/)
