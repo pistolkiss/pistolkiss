@@ -30,7 +30,7 @@ ${\space}$
     <td width="400">
       <div align="center">
 ${\space}$
-     ${\color{#9e8b85} ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space}$
+     ${\color{#9e8b85} \space >⩊< \space ♱ \space ♱ \space}$
         <img src="https://komarev.com/ghpvc/?username=scaIIywag&label=crews&color=b44e33&style=flat" alt="profile views" />
       ${\color{#9e8b85} \space ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space ♱}$
       </div>
