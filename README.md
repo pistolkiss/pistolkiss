@@ -38,7 +38,7 @@ ${\space}$
   </tr>
   <tr>
     <td width="400">
-      <img src= "https://github.com/user-attachments/assets/9e744b06-e06e-44f9-b5e2-aebb304eabf5" width="100%" alt="coquette" />
+      <img src= "https://github.com/user-attachments/assets/2ae22423-d4d2-493f-8833-ec2e6be9f4d6" width="100%" alt="coquette" />
     </td>
   </tr>
   <tr>
