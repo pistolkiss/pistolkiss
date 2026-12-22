@@ -5,7 +5,7 @@
     <td width="400">
       <div align="center">
 ${\space}$
-     ${\color{#9e8b85} \space >⩊< \space 𓄧 \space ♱ \space}$
+     ${\color{#9e8b85} \space (>⩊ \space <𓄧)}$
         <img src="https://komarev.com/ghpvc/?username=scaIIywag&label=⚓︎&color=b44e33&style=flat" alt="profile views" />
       ${\color{#9e8b85} \space ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space ♱}$
       </div>
