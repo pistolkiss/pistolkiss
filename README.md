@@ -7,7 +7,7 @@
 ${\space}$
      ${\color{#9e8b85} \space (>⩊ \space <𓄧)}$
         <img src="https://komarev.com/ghpvc/?username=scaIIywag&label=⚓︎&color=b44e33&style=flat" alt="profile views" />
-       ${\color{#000000} (ㅍ_╂) \space}$
+       ${\color{#000000} (> \space _╂) \space}$
       </div>
     </td>
   </tr>
