@@ -6,7 +6,7 @@
       <div align="center">
 ${\space}$
      ${\color{#9e8b85} \space >⩊< \space 𓄧 \space ♱ \space}$
-        <img src="https://komarev.com/ghpvc/?username=scaIIywag&label=☠&color=b44e33&style=flat" alt="profile views" />
+        <img src="https://komarev.com/ghpvc/?username=scaIIywag&label=⚓︎&color=b44e33&style=flat" alt="profile views" />
       ${\color{#9e8b85} \space ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space ♱}$
       </div>
     </td>
